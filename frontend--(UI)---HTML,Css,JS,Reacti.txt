@@ -1,0 +1,8 @@
+frontend--(UI)---HTML,Css,JS,Reactis,Scss,avd-js,bootstarap,sassy cascading style sheets
+------------------------------------------------------------------api(crud)post-get-update,delete
+backend--- java
+----------------------------------
+databass-- SQL
+
+
+toolkits--postman,github

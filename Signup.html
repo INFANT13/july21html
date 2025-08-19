@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="Signup.css">
+</head>
+<body class="Total">
+    <div class="Signup-contents">
+
+    <input type="text" placeholder="Enter Your FirstName" class="input-box" id="input1"/><br/>
+    <input type="text" placeholder="Enter Your LastName"class="input-box" id="input2"/><br/>
+    <input type="text" placeholder="Enter Your UserName"class="input-box" id="input3"/><br/>
+    <input type="text" placeholder="Enter Your Password"class="input-box" id="input4"/><br/>
+    <input type="number" placeholder="Enter Your PhoneNumber"class="input-box" id="input5"/><br/>
+
+    <button onclick="handlesSubmit()">Sign Up</button>
+
+</div>
+<script>
+    function handlesSubmit(){
+        console.log("Form submitted!");
+let fname =document.getElementById("input1").Value.trim();
+let lname =document.getElementById("input2").Value.trim();
+let username =document.getElementById("input3").Value.trim();
+let pass = document.getElementById("input4").Value.trim();
+let phnumber = document.getElementById("input5").Value.trim();
+
+const nameRegex = /^[a-zA-Z\s-]+$/
+const usernameRegex = /^[A-Za-z0-9_](4,20}$/;
+const passwordRegex = /^(?-,[A-Za-z]) (?-.*\d) [A-Za-z\d] (6,}$/;
+const phoneRegex = /^[0-9]{10}$/;
+
+if(fname ===''|| lname ==='' || username ==='' || pass ==='' || phnumber ==='')
+{
+alert("Pls fill all the fields")
+    }else{
+        alert("Signup success")
+
+        window.location.href ="Login.html"
+    }
+    }
+
+</script>
+<h1> changes from infant</h1>
+<h2> hi</h2>
+</body>
+    
+</html>

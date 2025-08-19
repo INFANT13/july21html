@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width,initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body class="Log">
+        <div class="Login-contents">
+    <input type="text" placeholder="Enter Your UserName" class="input-box" id="input1"/><br/>
+    <input type="text" placeholder="Enter Your Password"class="input-box" id="input2"/><br/>
+    <button onclick="handlesSubmit()">Login</button>
+</div>
+<script>
+    function handlesSubmit(){
+let username =document.getElementById("input1").Value
+let Password =document.getElementById("input2").Value
+
+if(username ===''|| Password ==='' )
+{
+alert("Pls fill all the fields")
+    }else{
+        alert("Login success")
+        
+    }
+    }
+
+
+</script>
+
+    </body>
+</html>
